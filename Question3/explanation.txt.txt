@@ -1,0 +1,11 @@
+cat > explanation.txt << 'EOF'
+This script reads student marks from marks.txt.
+
+Each student has marks in three subjects.
+Passing marks for each subject is 33.
+
+The script:
+- Prints students who failed in exactly one subject
+- Prints students who passed all subjects
+- Displays the count of students in each category
+EOF

@@ -1,0 +1,9 @@
+This script processes email addresses from emails.txt.
+
+It identifies valid email addresses of the format:
+letters_and_digits@letters.com
+
+Valid email addresses are saved in valid.txt after removing duplicates.
+Invalid email addresses are saved in invalid.txt.
+
+The script uses grep, sort, uniq, and redirection.

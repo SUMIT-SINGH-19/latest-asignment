@@ -1,0 +1,8 @@
+abc@gmail.com
+test123@yahoo.com
+abc@gmail.com
+john@company.com
+invalid@123.com
+wrongmail.com
+user@site.in
+hello123@world.com

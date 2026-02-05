@@ -1,0 +1,9 @@
+This script analyzes the text present in input.txt.
+
+It calculates:
+- The longest word
+- The shortest word
+- The average word length
+- The total number of unique words
+
+The script uses Linux commands such as tr, sort, uniq, wc, awk, and pipes.

@@ -1,0 +1,6 @@
+Total log entries: 5
+INFO messages: 2
+WARNING messages: 1
+ERROR messages: 2
+Most recent ERROR:
+2024-01-01 10:20:00 ERROR Disk full

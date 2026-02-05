@@ -1,0 +1,10 @@
+This script monitors system processes.
+It displays:
+1. Top 5 CPU-consuming processes
+2. Top 5 Memory-consuming processes
+3. Total number of running processes
+
+Commands used:
+- ps: to list processes
+- head: to limit output
+- wc: to count processes

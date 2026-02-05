@@ -1,0 +1,4 @@
+Item-wise total values:
+orange 12
+apple 18
+banana 7

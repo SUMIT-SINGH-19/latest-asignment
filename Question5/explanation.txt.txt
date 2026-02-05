@@ -1,0 +1,10 @@
+This script compares two directories named dirA and dirB.
+
+The script performs the following tasks:
+1. Lists files that are present only in dirA.
+2. Lists files that are present only in dirB.
+3. For files with the same name in both directories, it checks whether their contents are the same or different.
+
+The comparison is done using standard Linux commands such as ls, grep, and cmp.
+
+The script does not copy, delete, or modify any files. It only displays comparison results.
